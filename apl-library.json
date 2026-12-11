@@ -1,0 +1,20 @@
+{
+  "name": "pyserial_asyncio_fast",
+  "package": "pyserial-asyncio-fast",
+  "version": "1.0.0",
+  "title": "مكتبة pyserial_asyncio_fast للغة APL",
+  "description": "مكتبة serial_asyncio_fast للغة APL. كلمات عربية للغة APL تلف حزمة serial_asyncio_fast.",
+  "entry": "pyserial_asyncio_fast_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyserial-asyncio-fast"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyserial_asyncio_fast"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyserial_asyncio_fast"
+}
